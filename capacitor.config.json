@@ -1,0 +1,6 @@
+{
+  "appId": "com.neeraj.calculator",
+  "appName": "कैलकुलेटर",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
